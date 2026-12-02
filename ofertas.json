@@ -1,6 +1,366 @@
 {
-  "updated": "2026-12-02T14:51:26.816Z",
+  "updated": "2026-12-02T15:25:00-03:00",
   "offers": [
+    {
+      "id": "ml-MLB34698946",
+      "title": "Máquina de Gelo Turbo Ice Premium Mondial 120W (MG-12-GI)",
+      "store": "Mercado Livre",
+      "price": "R$ 505,54",
+      "pay": "no Pix",
+      "badge": "BOA OFERTA",
+      "why": [
+        "Preço conferido em 02/12 às 15h.",
+        "Loja oficial no Mercado Livre."
+      ],
+      "seller": "Loja oficial no Mercado Livre",
+      "cat": "Casa e Eletrodomésticos",
+      "sub": "Eletroportáteis",
+      "img": "https://http2.mlstatic.com/D_NQ_NP_967671-MLA99522477394_122025-O.jpg",
+      "link": "https://meli.la/29agh4w",
+      "chamada": "GELO PRONTO EM MINUTOS PRO CALOR 🧊",
+      "checked": "2026-12-02T15:20:00-03:00",
+      "group": true
+    },
+    {
+      "id": "nike-029489",
+      "title": "Tênis Nike Air Max Nuaxis Masculino",
+      "store": "Nike",
+      "price": "R$ 289,99",
+      "pay": "no Pix ou R$ 305,24 em até 2x sem juros",
+      "badge": "BOA OFERTA",
+      "why": [
+        "Preço conferido em 02/12 às 15h.",
+        "Loja oficial Nike."
+      ],
+      "seller": "Loja oficial Nike",
+      "cat": "Moda e Acessórios",
+      "sub": "Calçados",
+      "img": "https://imgnike-a.akamaihd.net/1300x1300/02948951A2.jpg",
+      "link": "https://www.awin1.com/cread.php?awinmid=17652&awinaffid=3163493&clickref=site&ued=https%3A%2F%2Fwww.nike.com.br%2Ftenis-nike-air-max-nuaxis-masculino-029489.html",
+      "chamada": "AIR MAX PRO DIA A DIA 👟",
+      "checked": "2026-12-02T15:20:00-03:00",
+      "group": true
+    },
+    {
+      "id": "shp-811879342_21299204342",
+      "title": "Ventilador 2 em 1 Britânia Maxx Force 60W (BVT301)",
+      "store": "Shopee",
+      "price": "R$ 108,90",
+      "pay": "",
+      "badge": "BOA OFERTA",
+      "why": [
+        "Preço conferido em 02/12 às 15h.",
+        "Loja oficial Britânia na Shopee."
+      ],
+      "seller": "Loja oficial Britânia na Shopee",
+      "cat": "Casa e Eletrodomésticos",
+      "sub": "Climatização",
+      "img": "https://down-br.img.susercontent.com/file/sg-11134201-825ar-mt70nwf41mgy2e",
+      "link": "https://s.shopee.com.br/7fbr7BLZlJ",
+      "chamada": "VENTILADOR QUE VIRA CIRCULADOR 🌀",
+      "checked": "2026-12-02T15:20:00-03:00",
+      "group": true
+    },
+    {
+      "id": "amz-B0F3Q2JH5Y",
+      "title": "Fritadeira Midea Air Fryer 5,5L",
+      "store": "Amazon",
+      "price": "R$ 279,65",
+      "pay": "",
+      "badge": "BOA OFERTA",
+      "why": [
+        "Preço conferido em 02/12 às 15h.",
+        "Vendido e entregue pela Amazon."
+      ],
+      "seller": "Vendido e entregue pela Amazon",
+      "cat": "Casa e Eletrodomésticos",
+      "sub": "Eletroportáteis",
+      "img": "https://m.media-amazon.com/images/I/71yDG3oU+mL._AC_SL1500_.jpg",
+      "link": "https://amzn.to/4kP8pGM",
+      "chamada": "AIR FRYER DE 5,5 LITROS 🍟",
+      "checked": "2026-12-02T15:20:00-03:00",
+      "group": true
+    },
+    {
+      "id": "ml-MLB27705742",
+      "title": "Câmera Inteligente Intelbras IM5 SC Wi-Fi Full HD",
+      "store": "Mercado Livre",
+      "price": "R$ 249,90",
+      "pay": "",
+      "badge": "BOA OFERTA",
+      "why": [
+        "Preço conferido em 02/12 às 15h.",
+        "Loja oficial no Mercado Livre."
+      ],
+      "seller": "Loja oficial no Mercado Livre",
+      "cat": "Smartphones, Eletrônicos e TV",
+      "sub": "Segurança",
+      "img": "https://http2.mlstatic.com/D_NQ_NP_956317-MLA99482016644_112025-O.jpg",
+      "link": "https://meli.la/1gxFGVd",
+      "chamada": "DE OLHO NA CASA PELO CELULAR 📹",
+      "checked": "2026-12-02T15:20:00-03:00",
+      "group": true
+    },
+    {
+      "id": "shp-1242044379_22392993399",
+      "title": "Hipercalórico Dark Mass 3kg — Dark Lab",
+      "store": "Shopee",
+      "price": "R$ 78,90",
+      "pay": "",
+      "badge": "BOA OFERTA",
+      "why": [
+        "Preço conferido em 02/12 às 15h.",
+        "Loja oficial Dark Lab na Shopee."
+      ],
+      "seller": "Loja oficial Dark Lab na Shopee",
+      "cat": "Esporte e Suplementos",
+      "sub": "Suplementos",
+      "img": "https://down-br.img.susercontent.com/file/br-11134207-820lu-mw0bpqvwlaf5e9",
+      "link": "https://s.shopee.com.br/gS6mKH5eK",
+      "chamada": "PRA QUEM QUER GANHAR MASSA 💪",
+      "checked": "2026-12-02T15:20:00-03:00",
+      "group": true
+    },
+    {
+      "id": "nike-013012",
+      "title": "Tênis Nike Air Force 1 '07 Next Nature Feminino",
+      "store": "Nike",
+      "price": "R$ 404,98",
+      "pay": "no Pix ou R$ 426,30 em até 3x sem juros",
+      "badge": "BOA OFERTA",
+      "why": [
+        "Preço conferido em 02/12 às 15h.",
+        "Loja oficial Nike."
+      ],
+      "seller": "Loja oficial Nike",
+      "cat": "Moda e Acessórios",
+      "sub": "Calçados",
+      "img": "https://imgnike-a.akamaihd.net/1300x1300/01301254A1.jpg",
+      "link": "https://www.awin1.com/cread.php?awinmid=17652&awinaffid=3163493&clickref=site&ued=https%3A%2F%2Fwww.nike.com.br%2Ftenis-nike-air-force-1-07-next-nature-feminino-013012.html",
+      "chamada": "O AIR FORCE 1 BRANCO CLÁSSICO 🤍",
+      "checked": "2026-12-02T15:20:00-03:00",
+      "group": true
+    },
+    {
+      "id": "ml-MLB21961481",
+      "title": "Ômega 3 Omegafor Plus 240 cápsulas — Vitafor",
+      "store": "Mercado Livre",
+      "price": "R$ 213,53",
+      "pay": "no Pix ou R$ 223,53 nos outros meios",
+      "badge": "BOA OFERTA",
+      "why": [
+        "Preço conferido em 02/12 às 15h.",
+        "Loja oficial no Mercado Livre."
+      ],
+      "seller": "Loja oficial no Mercado Livre",
+      "cat": "Esporte e Suplementos",
+      "sub": "Suplementos",
+      "img": "https://http2.mlstatic.com/D_NQ_NP_833529-MLA99522251584_122025-O.jpg",
+      "link": "https://meli.la/22wYF6Y",
+      "chamada": "ÔMEGA 3 PRA VÁRIOS MESES 🐟",
+      "checked": "2026-12-02T15:20:00-03:00",
+      "group": true
+    },
+    {
+      "id": "shp-1526836548_23098514593",
+      "title": "Aspirador de Pó Vertical com Fio Electrolux 1100W 2 em 1, filtro HEPA (STK13A)",
+      "store": "Shopee",
+      "price": "R$ 189,90",
+      "pay": "",
+      "badge": "BOA OFERTA",
+      "why": [
+        "Preço conferido em 02/12 às 15h.",
+        "Loja oficial Electrolux na Shopee."
+      ],
+      "seller": "Loja oficial Electrolux na Shopee",
+      "cat": "Casa e Eletrodomésticos",
+      "sub": "Limpeza",
+      "img": "https://down-br.img.susercontent.com/file/sg-11134201-81zwa-mimra3am8kjrcc",
+      "link": "https://s.shopee.com.br/9AQetxB8AA",
+      "chamada": "ASPIRADOR VERTICAL 2 EM 1 🧹",
+      "checked": "2026-12-02T15:20:00-03:00",
+      "group": true
+    },
+    {
+      "id": "amz-B0GR11L1VP",
+      "title": "JBL Tune 730BT Fone Bluetooth Over-Ear Sem Fio — Preto",
+      "store": "Amazon",
+      "price": "R$ 242,10",
+      "pay": "",
+      "badge": "BOA OFERTA",
+      "why": [
+        "Preço conferido em 02/12 às 15h.",
+        "Vendido e entregue pela Amazon."
+      ],
+      "seller": "Vendido e entregue pela Amazon",
+      "cat": "Smartphones, Eletrônicos e TV",
+      "sub": "Fone de ouvido",
+      "img": "https://m.media-amazon.com/images/I/61dRLHx9tpL._AC_SL1500_.jpg",
+      "link": "https://amzn.to/4B9mUtL",
+      "chamada": "FONE JBL QUE COBRE A ORELHA 🎧",
+      "checked": "2026-12-02T15:20:00-03:00",
+      "group": true
+    },
+    {
+      "id": "miz-102257002-2-004",
+      "title": "Tênis de Corrida Feminino Mizuno Wave Rebellion Pro 2",
+      "store": "Mizuno",
+      "price": "R$ 799,99",
+      "pay": "em até 10x de R$ 79,99 sem juros",
+      "badge": "BOA OFERTA",
+      "why": [
+        "Preço conferido em 02/12 às 15h.",
+        "Loja oficial Mizuno."
+      ],
+      "seller": "Loja oficial Mizuno",
+      "cat": "Moda e Acessórios",
+      "sub": "Calçados",
+      "img": "https://mizunobr.vteximg.com.br/arquivos/ids/250977/102257002_2-004-01.jpg",
+      "link": "https://www.awin1.com/cread.php?awinmid=51271&awinaffid=3163493&clickref=site&ued=https%3A%2F%2Fwww.mizuno.com.br%2Ftenis-de-corrida-feminino-mizuno-wave-rebellion-pro-2-102257002-2-004%2Fp",
+      "chamada": "PLACA DE CARBONO PRA CORRER RÁPIDO 🏃‍♀️",
+      "checked": "2026-12-02T15:20:00-03:00",
+      "group": true
+    },
+    {
+      "id": "shp-811879342_21997684262",
+      "title": "Sanduicheira e Grill Britânia 2 em 1 750W (BGRE01)",
+      "store": "Shopee",
+      "price": "R$ 79,90",
+      "pay": "",
+      "badge": "BOA OFERTA",
+      "why": [
+        "Preço conferido em 02/12 às 15h.",
+        "Loja oficial Britânia na Shopee."
+      ],
+      "seller": "Loja oficial Britânia na Shopee",
+      "cat": "Casa e Eletrodomésticos",
+      "sub": "Eletroportáteis",
+      "img": "https://down-br.img.susercontent.com/file/sg-11134201-8258u-mudiny7ntseea9",
+      "link": "https://s.shopee.com.br/qlWyeBEuq",
+      "chamada": "MISTO QUENTE EM CASA 🥪",
+      "checked": "2026-12-02T15:20:00-03:00",
+      "group": true
+    },
+    {
+      "id": "ml-MLB82276953",
+      "title": "The Legend of Zelda: Ocarina of Time — Edição padrão (Nintendo, físico)",
+      "store": "Mercado Livre",
+      "price": "R$ 417,90",
+      "pay": "",
+      "badge": "BOA OFERTA",
+      "why": [
+        "Preço conferido em 02/12 às 15h.",
+        "Loja oficial no Mercado Livre."
+      ],
+      "seller": "Loja oficial no Mercado Livre",
+      "cat": "Informática e Games",
+      "sub": "Games",
+      "img": "https://http2.mlstatic.com/D_NQ_NP_985597-MLA121380176723_112026-O.jpg",
+      "link": "https://meli.la/23ULn3Y",
+      "chamada": "CLÁSSICO DO ZELDA EM MÍDIA FÍSICA 🗡️",
+      "checked": "2026-12-02T15:20:00-03:00",
+      "group": true
+    },
+    {
+      "id": "nike-014950",
+      "title": "Tênis Nike Court Vision Mid NN Masculino",
+      "store": "Nike",
+      "price": "R$ 329,99",
+      "pay": "no Pix ou R$ 347,36 em até 2x sem juros",
+      "badge": "BOA OFERTA",
+      "why": [
+        "Preço conferido em 02/12 às 15h.",
+        "Loja oficial Nike."
+      ],
+      "seller": "Loja oficial Nike",
+      "cat": "Moda e Acessórios",
+      "sub": "Calçados",
+      "img": "https://imgnike-a.akamaihd.net/1300x1300/01495051A8.jpg",
+      "link": "https://www.awin1.com/cread.php?awinmid=17652&awinaffid=3163493&clickref=site&ued=https%3A%2F%2Fwww.nike.com.br%2Ftenis-nike-court-vision-mid-014950.html",
+      "chamada": "CANO MÉDIO PRA USAR TODO DIA 👟",
+      "checked": "2026-12-02T15:20:00-03:00",
+      "group": true
+    },
+    {
+      "id": "shp-811879342_20975432875",
+      "title": "Cafeteira Britânia 28 cafezinhos 750W (CP28)",
+      "store": "Shopee",
+      "price": "R$ 94,90",
+      "pay": "",
+      "badge": "BOA OFERTA",
+      "why": [
+        "Preço conferido em 02/12 às 15h.",
+        "Loja oficial Britânia na Shopee."
+      ],
+      "seller": "Loja oficial Britânia na Shopee",
+      "cat": "Casa e Eletrodomésticos",
+      "sub": "Eletroportáteis",
+      "img": "https://down-br.img.susercontent.com/file/sg-11134201-8258l-muupkl2fqozt0b",
+      "link": "https://s.shopee.com.br/8AY7i89ikY",
+      "chamada": "CAFÉ PRA FAMÍLIA TODA ☕",
+      "checked": "2026-12-02T15:20:00-03:00",
+      "group": true
+    },
+    {
+      "id": "amz-B0F7J2KKFW",
+      "title": "Escova de Dente Elétrica Oral-B iO2, cabeça redonda",
+      "store": "Amazon",
+      "price": "R$ 261,00",
+      "pay": "",
+      "badge": "BOA OFERTA",
+      "why": [
+        "Preço conferido em 02/12 às 15h.",
+        "Vendido e entregue pela Amazon."
+      ],
+      "seller": "Vendido e entregue pela Amazon",
+      "cat": "Saúde e Beleza",
+      "sub": "Higiene",
+      "img": "https://m.media-amazon.com/images/I/61pnLvX5amL._AC_SL1200_.jpg",
+      "link": "https://amzn.to/4CI8F0O",
+      "chamada": "ESCOVA ELÉTRICA COM SENSOR DE PRESSÃO 🪥",
+      "checked": "2026-12-02T15:20:00-03:00",
+      "group": true
+    },
+    {
+      "id": "shp-811879342_19399682155",
+      "title": "Ventilador Circulador Britânia 30W 3 velocidades (BCA25A)",
+      "store": "Shopee",
+      "price": "R$ 59,90",
+      "pay": "",
+      "badge": "BOA OFERTA",
+      "why": [
+        "Preço conferido em 02/12 às 15h.",
+        "Loja oficial Britânia na Shopee."
+      ],
+      "seller": "Loja oficial Britânia na Shopee",
+      "cat": "Casa e Eletrodomésticos",
+      "sub": "Climatização",
+      "img": "https://down-br.img.susercontent.com/file/sg-11134201-825af-muw81l2yf6dg42",
+      "link": "https://s.shopee.com.br/8VAy6p2NLl",
+      "chamada": "CIRCULADOR PEQUENO PRO QUARTO 🌬️",
+      "checked": "2026-12-02T15:20:00-03:00",
+      "group": true
+    },
+    {
+      "id": "ml-MLB38503899",
+      "title": "Liquidificador Pratic Turbo Mondial 550W (L-98-B)",
+      "store": "Mercado Livre",
+      "price": "R$ 83,69",
+      "pay": "",
+      "badge": "BOA OFERTA",
+      "why": [
+        "Preço conferido em 02/12 às 15h.",
+        "Loja oficial no Mercado Livre."
+      ],
+      "seller": "Loja oficial no Mercado Livre",
+      "cat": "Casa e Eletrodomésticos",
+      "sub": "Eletroportáteis",
+      "img": "https://http2.mlstatic.com/D_NQ_NP_982834-MLA99402107530_112025-O.jpg",
+      "link": "https://meli.la/1FZnRUf",
+      "chamada": "LIQUIDIFICADOR PRO SUCO DO DIA 🥤",
+      "checked": "2026-12-02T15:20:00-03:00",
+      "group": true
+    },
     {
       "id": "amz-B09B2TSNNN",
       "title": "Echo Show 5 (geração mais recente) | Smart display com Alexa",
