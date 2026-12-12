@@ -1,0 +1,6 @@
+# Netlify: publica só a pasta site/ e SÓ quando ela muda (cada publicação custa créditos).
+# Os envios de ofertas.json, fila/ e sombra/ (várias vezes por dia) não disparam publicação.
+[build]
+  publish = "site"
+  command = ""
+  ignore = "git diff --quiet $CACHED_COMMIT_REF $COMMIT_REF -- site/"
