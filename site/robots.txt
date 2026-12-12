@@ -1,0 +1,5 @@
+User-agent: *
+Allow: /
+Disallow: /emails/
+
+Sitemap: https://precobaixobr.com.br/sitemap.xml

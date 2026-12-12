@@ -1,0 +1,16 @@
+/ofertas/ofertas.json
+  Access-Control-Allow-Origin: *
+  Cache-Control: no-cache, no-store, must-revalidate
+  Content-Type: application/json; charset=utf-8
+
+/*
+  Cache-Control: public, max-age=0, must-revalidate
+
+/fontes/*
+  Cache-Control: public, max-age=31536000, immutable
+
+/emails/*
+  X-Robots-Tag: noindex
+
+/preco/mapa.js
+  Cache-Control: no-cache

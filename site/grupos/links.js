@@ -1,0 +1,2 @@
+/* Links de convite de cada grupo (25/11/2026). Vazio = cai no grupo geral. */
+window.PBC_GRUPOS={geral:'',apple:'https://chat.whatsapp.com/JJskCkQeAz13KcUcq1rG7d',tech:'https://chat.whatsapp.com/EAGCDfvsy8wFhIE2WgET0U',beleza:'https://chat.whatsapp.com/DGfJNL5Y6kyJdrOuSeA4ti',fitness:'https://chat.whatsapp.com/JEPCPUy99gNAiqlMkLjMcn',moda:'https://chat.whatsapp.com/H8Tibu7mPZzGzFPKh65nDb',casa:'https://chat.whatsapp.com/Eac98lSZRqq9AO43OLW6XV'};

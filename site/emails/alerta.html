@@ -1,0 +1,57 @@
+<!doctype html>
+<html lang="pt-BR">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Seu aviso: {{ contact.PRODUTO }} apareceu em oferta</title>
+</head>
+<body style="margin:0;padding:0;background:#E3E6E6;">
+<div style="display:none;max-height:0;overflow:hidden;">{{ contact.OFERTA_PRECO }} na {{ contact.OFERTA_LOJA }}. Preço conferido.</div>
+<table role="presentation" width="100%" cellpadding="0" cellspacing="0" border="0" style="background:#E3E6E6;">
+<tr><td align="center" style="padding:20px 12px;">
+<table role="presentation" width="600" cellpadding="0" cellspacing="0" border="0" style="width:100%;max-width:600px;background:#FFFFFF;border-radius:12px;overflow:hidden;font-family:Arial,Helvetica,sans-serif;color:#16181D;">
+<tr><td style="background:#16181D;padding:16px 24px;">
+<table role="presentation" cellpadding="0" cellspacing="0" border="0"><tr>
+<td style="padding-right:10px;"><img src="https://precobaixobr.com.br/logo.jpg" width="40" height="40" alt="Preço Baixo Club" style="display:block;border-radius:8px;"></td>
+<td style="color:#FFFFFF;font-size:18px;font-weight:bold;">Preço Baixo Club</td>
+</tr></table>
+</td></tr>
+<tr><td style="padding:26px 24px 8px;">
+<div style="font-size:13px;font-weight:bold;color:#C2410C;letter-spacing:1px;">SEU AVISO CHEGOU</div>
+<div style="font-size:24px;font-weight:bold;line-height:1.25;margin:8px 0;">Você pediu, a gente achou: {{ contact.PRODUTO }} em oferta</div>
+<div style="font-size:15px;color:#3D424B;line-height:1.5;">Você pediu para avisarmos quando aparecesse oferta de <b>"{{ contact.PRODUTO }}"</b>. Conferimos o preço e vale a pena olhar:</div>
+</td></tr>
+<tr><td style="padding:16px 24px;">
+<table role="presentation" width="100%" cellpadding="0" cellspacing="0" border="0" style="border:1px solid #DDE0E3;border-radius:12px;">
+<tr><td align="center" style="background:#F7F7F7;padding:16px;border-radius:12px 12px 0 0;"><a href="{{ contact.OFERTA_LINK }}"><img src="{{ contact.OFERTA_IMG }}" width="260" alt="{{ contact.OFERTA_TITULO }}" style="display:block;width:260px;max-width:100%;height:auto;"></a></td></tr>
+<tr><td style="padding:16px 18px 20px;">
+<div style="display:inline-block;font-size:12px;font-weight:bold;color:#3D424B;background:#F2F3F3;border-radius:6px;padding:4px 8px;">{{ contact.OFERTA_CATEGORIA }}</div>
+<div style="font-size:17px;font-weight:bold;margin:10px 0 6px;line-height:1.35;">{{ contact.OFERTA_TITULO }}</div>
+<div style="font-size:28px;font-weight:bold;">{{ contact.OFERTA_PRECO }}</div>
+<div style="font-size:14px;color:#3D424B;margin-top:4px;">{{ contact.OFERTA_PRECO2 }}</div>
+<div style="font-size:14px;color:#3D424B;margin-top:4px;">{{ contact.OFERTA_LOJA }}</div>
+<table role="presentation" width="100%" cellpadding="0" cellspacing="0" border="0" style="margin-top:16px;"><tr><td align="center" style="background:#FF6A1A;border-radius:12px;">
+<a href="{{ contact.OFERTA_LINK }}" style="display:block;padding:15px 10px;color:#16181D;font-size:17px;font-weight:bold;text-decoration:none;">Ver oferta</a>
+</td></tr></table>
+<div style="font-size:12px;color:#5B606A;text-align:center;margin-top:10px;">{{ contact.OFERTA_CONFERIDA }}. Preço e estoque podem mudar a qualquer momento.</div>
+</td></tr>
+</table>
+</td></tr>
+<tr><td style="padding:4px 24px 22px;">
+<table role="presentation" width="100%" cellpadding="0" cellspacing="0" border="0" style="background:#F2F3F3;border-radius:12px;"><tr><td style="padding:14px 16px;">
+<div style="font-size:15px;font-weight:bold;">Quer ver as ofertas antes de todo mundo?</div>
+<div style="font-size:14px;color:#3D424B;line-height:1.45;margin:4px 0;">No grupo do WhatsApp as ofertas conferidas saem primeiro. É grátis.</div>
+<a href="https://precobaixobr.com.br/grupo/" style="font-size:14px;font-weight:bold;color:#007185;">Entrar no grupo do Preço Baixo Club ›</a>
+</td></tr></table>
+</td></tr>
+<tr><td style="border-top:1px solid #DDE0E3;padding:16px 24px 22px;font-size:12px;color:#5B606A;line-height:1.5;">
+Você recebeu este e-mail porque pediu um aviso em precobaixobr.com.br. Cada pedido vale por 60 dias.<br>
+<a href="{{ unsubscribe }}" style="color:#007185;">Cancelar os avisos</a> · <a href="https://precobaixobr.com.br/privacidade/" style="color:#007185;">Privacidade</a><br>
+Os links são de afiliado: podemos receber uma comissão pela compra, sem custo extra para você.<br>
+Preço Baixo Club · contato@precobaixobr.com.br
+</td></tr>
+</table>
+</td></tr>
+</table>
+</body>
+</html>
