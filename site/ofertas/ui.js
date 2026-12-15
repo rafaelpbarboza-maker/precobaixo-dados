@@ -35,7 +35,7 @@
       '<div class="lj"><b>' + E(o.store) + '</b>' + (P.ago2(o.checked) ? '<span>conferido ' + E(P.ago2(o.checked)) + '</span>' : '') + '</div></div></a>';
   };
   P.mini = function (o) {
-    return '<a class="mi2" href="' + P.oferta(o) + '"><div class="f">' + P.img(o, '') + '</div><b class="pr">' + P.preco(o.price) + '</b><span>' + E(o.title) + '</span></a>';
+    return '<a class="mi2" href="' + P.oferta(o) + '"><div class="f">' + P.img(o, o.title) + '</div><b class="pr">' + P.preco(o.price) + '</b><span>' + E(o.title) + '</span></a>';
   };
   P.painel = function (t, sub, cor, lista, link) {
     if (lista.length < 4) return '';
