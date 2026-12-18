@@ -53,6 +53,46 @@
     "moda",
     "casa"
    ]
+  },
+  {
+   "tipo": "oferta",
+   "id": "arn-574",
+   "loja": "Arno",
+   "img": "https://lojaarno.vteximg.com.br/arquivos/ids/175988/3168430311343_00.png",
+   "legenda": "*YAKISOBA DE CHEF NO FOGÃO DE INDUÇÃO 🥢🔥*\n\n_Frigideira Wok Aço Inox Com Indução Tefal Jamie Oliver 28cm_\n\n🔥 Por R$ 159,99 em até 3x sem juros\n\n🛒 Compre aqui: https://is.gd/32KsMT\n\n🏬 Loja oficial Arno\n\n👥 Chame quem gosta de economizar — lá a pessoa escolhe o que quer receber: https://precobaixobr.com.br/grupos",
+   "subgrupos": [
+    "casa"
+   ]
+  },
+  {
+   "tipo": "oferta",
+   "id": "amz-B09YRZHRGM",
+   "loja": "Amazon",
+   "img": "https://m.media-amazon.com/images/I/41F8AASIVPL._AC_SL1000_.jpg",
+   "legenda": "*JOGO ABRE RÁPIDO: MENOR PREÇO EM 3 MESES 🎮*\n\n_SSD Adata Legend 710 512GB NVMe M.2 2280 (Leitura até 2400MB/s e Gravação até 1600MB/s)_\n\n🔥 Por R$ 669,90\n\n🛒 Compre aqui: https://amzn.to/4Au09Qx\n\n🏬 Vendido pela Amazon\n\n👥 Chame quem gosta de economizar — lá a pessoa escolhe o que quer receber: https://precobaixobr.com.br/grupos",
+   "subgrupos": [
+    "tech"
+   ]
+  },
+  {
+   "tipo": "oferta",
+   "id": "miz-8020",
+   "loja": "Mizuno",
+   "img": "https://mizunobr.vteximg.com.br/arquivos/ids/252324/MNMFA51938_1-041-01.jpg",
+   "legenda": "*GRIP PRA NÃO ESCORREGAR DENTRO DA CHUTEIRA ⚽🧦*\n\n_Meião de Futebol Mizuno Grip tam.. 39-44_\n\n🔥 Por R$ 29,99 em até 12x sem juros\n\n🛒 Compre aqui: https://is.gd/bhqTmP\n\n🏬 Loja oficial Mizuno\n\n👥 Chame quem gosta de economizar — lá a pessoa escolhe o que quer receber: https://precobaixobr.com.br/grupos",
+   "subgrupos": [
+    "moda"
+   ]
+  },
+  {
+   "tipo": "oferta",
+   "id": "amz-B0H3M9CRTV",
+   "loja": "Amazon",
+   "img": "https://m.media-amazon.com/images/I/41nXVumJIeL._AC_SL1000_.jpg",
+   "legenda": "*PRA NETA OUVIR K-POP NO NATAL 🎁🎶*\n\n_Headphone Bluetooth Pulse HB100, Branco - PH445_\n\n🔥 Por R$ 92,66\n\n🛒 Compre aqui: https://amzn.to/4gIETPQ\n\n🏬 Vendido pela Amazon\n\n👥 Chame quem gosta de economizar — lá a pessoa escolhe o que quer receber: https://precobaixobr.com.br/grupos",
+   "subgrupos": [
+    "tech"
+   ]
   }
  ]
 }
