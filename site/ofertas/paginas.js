@@ -91,7 +91,7 @@
     if (seller && !/^(vendido|loja oficial|enviado)/i.test(seller)) seller = 'Vendido por ' + seller;
     var hist = (window.PBC_MAPA || {})[o.id];
     var why = (o.why || []).map(function (w) { return '<li>' + E(w) + '</li>'; }).join('');
-    var h = '<div class="pp"><div class="galeria">' + (o.img ? '<img src="' + E(P.safeUrl(o.img)) + '" alt="' + E(o.title) + '" referrerpolicy="no-referrer">' : '') + '</div>' +
+    var h = '<div class="pp"><div class="galeria">' + (o.img ? '<img src="' + E(P.foto(P.safeUrl(o.img), 800)) + '" data-o="' + E(P.safeUrl(o.img)) + '" onerror="this.onerror=null;this.src=this.getAttribute(\'data-o\')" alt="' + E(o.title) + '" width="800" height="800" fetchpriority="high" decoding="async" referrerpolicy="no-referrer">' : '') + '</div>' +
       '<div class="info">' + P.selo(o).replace('class="sl', 'class="selo') + '<h1>' + E(o.title) + '</h1>' +
       '<div class="meta">' + E(o.store) + (seller ? ' · ' + E(seller) : '') + ' · conferido ' + E(P.ago(o.checked)) + ' (' + E(P.clock(o.checked)) + ')</div>' +
       (why ? '<div class="resp"><div class="k">Por que essa oferta é boa</div><ul class="porque">' + why + '</ul></div>' : '') +

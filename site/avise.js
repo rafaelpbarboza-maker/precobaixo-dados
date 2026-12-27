@@ -11,8 +11,8 @@ document.addEventListener('focusin',function(e){var el=e.target;if(el&&el.name==
   if (window.__pbcAvise) return; window.__pbcAvise = 1;
   var FORM = 'https://5e7e9578.sibforms.com/serve/MUIFAIcu1gAQbFsAQ-FHiCvBgHQASkNWrei76sjv3yH4DWs3_4LZhO8X64KsmZUVjeABhBf0X4_F3og-zB06fZTefVwPsCNJfh_-ZLAYfdbvc_cVPkqgVMebcPqTN-s2KkYsRILcgdjwoo-pyvUNQroVIuIzWuN7W_FXS03_TbVF8MsTQxvd3voFG04QwAOOQ7Y2NIFE8ATt8hN8EA==';
   var css = '' +
-    '.pbcav-fab{position:fixed;right:16px;bottom:20px;z-index:9998;width:56px;height:56px;border-radius:28px;border:0;background:#FF6A1A;box-shadow:0 6px 18px rgba(255,106,26,.45);display:flex;align-items:center;justify-content:center;cursor:pointer}' +
-    '.pbcav-tip{position:fixed;right:16px;bottom:88px;z-index:9998;width:250px;background:#fff;border-radius:14px;padding:12px 14px;box-shadow:0 8px 24px rgba(22,24,29,.18);font:14px Inter,Arial,sans-serif;color:#16181D}' +
+    '.pbcav-fab{position:fixed;right:12px;bottom:14px;z-index:9998;width:48px;height:48px;border-radius:24px;border:0;background:#FF6A1A;box-shadow:0 6px 18px rgba(255,106,26,.45);display:flex;align-items:center;justify-content:center;cursor:pointer}' +
+    '.pbcav-tip{position:fixed;right:12px;bottom:72px;z-index:9998;width:250px;background:#fff;border-radius:14px;padding:12px 14px;box-shadow:0 8px 24px rgba(22,24,29,.18);font:14px Inter,Arial,sans-serif;color:#16181D}' +
     '.pbcav-tip b{display:block;margin-bottom:4px}.pbcav-tip p{margin:0;color:#3D424B;font-size:13px;line-height:1.4}' +
     '.pbcav-tip .pbcav-go{margin-top:6px;background:none;border:0;padding:6px 0;color:#C2410C;font:700 14px Inter,Arial,sans-serif;cursor:pointer}' +
     '.pbcav-tip .pbcav-x{position:absolute;top:4px;right:4px;width:32px;height:32px;border:0;background:none;color:#5B606A;font-size:18px;cursor:pointer}' +
@@ -30,7 +30,7 @@ document.addEventListener('focusin',function(e){var el=e.target;if(el&&el.name==
     '.pbcav-modo input[type=text]{flex:1 1 auto;width:auto!important;min-width:0;padding:5px 8px!important;font-size:13px!important;height:auto!important;margin:0!important}' +
     '.pbcav-btn{display:block;width:100%;height:50px;border:0;border-radius:12px;background:#FF6A1A;color:#16181D;font:800 16px Inter,Arial,sans-serif;cursor:pointer}' +
     '.pbcav-btn[disabled]{opacity:.6}' +
-    '.pbcav-sm{font-size:11px;color:#5B606A;text-align:center;margin-top:10px}.pbcav-sm a{color:#007185}' +
+    '.pbcav-sm{font-size:12px;color:#5B606A;text-align:center;margin-top:10px}.pbcav-sm a{color:#007185}' +
     '.pbcav-err{color:#B42318;font-size:13px;margin:-4px 0 10px;display:none}' +
     '.pbcav-close{position:absolute;top:12px;right:12px;width:44px;height:44px;border:0;background:#F2F3F3;border-radius:22px;cursor:pointer;font-size:18px}' +
     '.pbcav-wa{display:flex;align-items:center;justify-content:center;height:48px;border-radius:12px;background:#16181D;color:#fff!important;font-weight:700;text-decoration:none;margin-top:12px}';
@@ -51,7 +51,7 @@ document.addEventListener('focusin',function(e){var el=e.target;if(el&&el.name==
     tip.querySelector('.pbcav-x').onclick = function () { tip.remove(); };
     tip.querySelector('.pbcav-go').onclick = function () { open(); };
   }
-  setTimeout(showTip, 12000);
+  setTimeout(showTip, 30000);
 
   var dim, sh, lastQ = '';
   function close() { if (dim) dim.remove(); if (sh) sh.remove(); dim = sh = null; fab.focus(); }
@@ -67,7 +67,7 @@ document.addEventListener('focusin',function(e){var el=e.target;if(el&&el.name==
       '<div class="pbcav-modo" role="radiogroup" aria-label="Como avisar"><label><input type="radio" name="pbcav_modo" value="modelo" checked> Só quando sair este modelo</label><label><input type="radio" name="pbcav_modo" value="seg"> Sempre que sair oferta de <input type="text" name="SEG" maxlength="40" aria-label="Tipo de produto" placeholder="ex.: iPhone"></label></div>' +
       '<label>Seu e-mail<input type="email" name="EMAIL" required autocomplete="email" placeholder="voce@email.com"></label>' +
       '<input type="text" name="email_address_check" value="" tabindex="-1" autocomplete="off" style="position:absolute;left:-9999px" aria-hidden="true">' +
-      '<label class="pbcav-ck"><input type="checkbox" name="ok" checked> Aceito receber e-mails de aviso do Preço Baixo Club. Posso cancelar quando quiser.</label>' +
+      '<label class="pbcav-ck"><input type="checkbox" name="ok"> Aceito receber e-mails de aviso do Preço Baixo Club. Posso cancelar quando quiser.</label>' +
       '<div class="pbcav-err" role="alert"></div>' +
       '<button class="pbcav-btn" type="submit">Me avise</button>' +
       '<div class="pbcav-sm">Seu e-mail é usado só para estes avisos. <a href="/privacidade/">Política de privacidade</a></div></form>';

@@ -5,6 +5,16 @@
   var E = function (s) { return String(s == null ? '' : s).replace(/[&<>"']/g, function (c) { return { '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;', "'": '&#39;' }[c]; }); };
   var URLOK = function (u) { return /^https:\/\//i.test(u || '') ? u : '#'; };
   P.E = E;
+  /* 27/12: foto no tamanho do quadro (a loja entrega a versão menor); se a menor falhar, volta a original */
+  P.foto = function (u, n) {
+    u = String(u || ''); n = n || 400;
+    if (/^https:\/\/m\.media-amazon\.com\//.test(u)) return u.replace(/\._AC_S[LXY]\d+_\./, '._AC_SL' + n + '_.');
+    if (/^https:\/\/(a-static\.mlcdn\.com\.br|imgnike-a\.akamaihd\.net)\//.test(u)) return u.replace(/\/\d{3,4}x\d{3,4}\//, '/' + n + 'x' + n + '/');
+    if (/^https:\/\/[a-z0-9-]+\.vteximg\.com\.br\/arquivos\/ids\/\d+\//.test(u)) return u.replace(/(\/arquivos\/ids\/\d+)\//, '$1-' + n + '-' + n + '/');
+    if (/^https:\/\/(down-br\.img\.susercontent\.com|cf\.shopee\.com\.br)\/file\/[^?_]+$/.test(u)) return u + '_tn';
+    if (/^https:\/\/cdn\.shopify\.com\/[^?]+$/.test(u)) return u + '?width=' + n;
+    return u;
+  };
   P.oferta = function (o) { return '/ofertas/oferta/?id=' + encodeURIComponent(o.id); };
   P.naLoja = function (st) { return (/^mercado livre$/i.test(st || '') ? 'no ' : 'na ') + (st || 'loja'); };
   /* preço grande com centavos pequenos: R$ 1.234,56 */
@@ -25,7 +35,10 @@
     if (/cupom/i.test(b)) return '<span class="sl c">' + E(b) + '</span>';
     return '<span class="sl">Preço conferido</span>';
   };
-  P.img = function (o, alt) { return o.img ? '<img src="' + E(URLOK(o.img)) + '" alt="' + E(alt || '') + '" loading="lazy" referrerpolicy="no-referrer">' : ''; };
+  P.img = function (o, alt, cedo) {
+    if (!o.img) return ''; var u = URLOK(o.img), m = P.foto(u, 400);
+    return '<img src="' + E(m) + '"' + (m !== u ? ' data-o="' + E(u) + '" onerror="this.onerror=null;this.src=this.getAttribute(\'data-o\')"' : '') + ' alt="' + E(alt || '') + '" width="400" height="400"' + (cedo ? ' fetchpriority="high"' : ' loading="lazy"') + ' decoding="async" referrerpolicy="no-referrer">';
+  };
   P.ago2 = function (iso) { return P.ago ? P.ago(iso) : ''; };
   /* cartão de produto (grade e trilho) */
   P.card = function (o) {
@@ -34,12 +47,12 @@
       '<div class="pr">' + P.preco(o.price) + '</div>' + P.pag(o.pay) +
       '<div class="lj"><b>' + E(o.store) + '</b>' + (P.ago2(o.checked) ? '<span>conferido ' + E(P.ago2(o.checked)) + '</span>' : '') + '</div></div></a>';
   };
-  P.mini = function (o) {
-    return '<a class="mi2" href="' + P.oferta(o) + '"><div class="f">' + P.img(o, o.title) + '</div><b class="pr">' + P.preco(o.price) + '</b><span>' + E(o.title) + '</span></a>';
+  P.mini = function (o, cedo) {
+    return '<a class="mi2" href="' + P.oferta(o) + '"><div class="f">' + P.img(o, o.title, cedo === true) + '</div><b class="pr">' + P.preco(o.price) + '</b><span>' + E(o.title) + '</span></a>';
   };
-  P.painel = function (t, sub, cor, lista, link) {
+  P.painel = function (t, sub, cor, lista, link, cedo) {
     if (lista.length < 4) return '';
-    return '<section class="pn ' + cor + '"><div class="pt"><div><h2>' + E(t) + '</h2><small>' + E(sub) + '</small></div><a href="' + link + '" aria-label="Ver mais: ' + E(t) + '">›</a></div><div class="g4">' + lista.slice(0, 4).map(P.mini).join('') + '</div></section>';
+    return '<section class="pn ' + cor + '"><div class="pt"><div><h2>' + E(t) + '</h2><small>' + E(sub) + '</small></div><a href="' + link + '" aria-label="Ver mais: ' + E(t) + '">›</a></div><div class="g4">' + lista.slice(0, 4).map(function (o) { return P.mini(o, cedo === true); }).join('') + '</div></section>';
   };
   P.codigo = function (c) { var m = String(c.code || '').match(/^(.*?)\s*\((.+)\)\s*$/); return m ? m[1] : String(c.code || ''); };
   P.cupom = function (c) {
@@ -94,9 +107,9 @@
     var porCat = {}; TODAS.forEach(function (o) { if (o.cat) (porCat[o.cat] = porCat[o.cat] || []).push(o); });
     var cats = (P.CATS || []).map(function (c) { return c[0]; }).filter(function (c) { return porCat[c]; }).sort(function (a, b) { return porCat[b].length - porCat[a].length; });
     var cores = ['p3', 'p4', 'p5', 'p2', 'p1'], k = 0, pn = '';
-    pn += P.painel('Achados do dia', 'escolhidos pelo Clube', 'p1', pega(top, 4), '/ofertas/todas/');
+    pn += P.painel('Achados do dia', 'escolhidos pelo Clube', 'p1', pega(top, 4), '/ofertas/todas/', true);
     if (hist.length >= 4) pn += P.painel('Menor preço recente', 'abaixo do que costuma custar', 'p2', pega(hist, 4), '/ofertas/todas/?ordem=historico');
-    cats.forEach(function (c) { if (porCat[c].length >= 4 && k < 5) { var h = P.painel(P.CURTO[c] || c, porCat[c].length + ' ofertas conferidas hoje', cores[k % cores.length], pega(P.misturar(porCat[c]), 4), P.catUrl(c)); if (h) { pn += h; k++; } } });
+    cats.forEach(function (c) { if (porCat[c].length >= 4 && k < 5) { var h = P.painel(P.CURTO[c] || c, porCat[c].length + ' ofertas conferidas', cores[k % cores.length], pega(P.misturar(porCat[c]), 4), P.catUrl(c)); if (h) { pn += h; k++; } } });
     var doDia = pega(top, 12), menor = pega(hist.length >= 6 ? hist : top, 12), recentes = pega(TODAS.slice().sort(function (a, b) { return (Date.parse(b.checked) || 0) - (Date.parse(a.checked) || 0); }), 12);
     var bolas = P.PAGS_CAT.map(function (c) { return '<a href="/ofertas/c/' + c[0] + '/"><i>' + c[2] + '</i>' + E(c[1]) + '</a>'; }).join('') +
       cats.map(function (c) { return '<a href="' + P.catUrl(c) + '"><i>' + (P.ICONE[c] || '🛍️') + '</i>' + E(P.CURTO[c] || c) + '</a>'; }).join('');
@@ -108,15 +121,18 @@
   /* ===== só no navegador ===== */
   P.roda = function () {
     var f = document.getElementById('fila2'), p = document.getElementById('pts'); if (!f || !f.children.length) return;
-    var parado = false, t; p.innerHTML = '';
+    p.innerHTML = '';
     for (var k = 0; k < f.children.length; k++) p.appendChild(document.createElement('i'));
     var passo = function () { return f.children[0].offsetWidth + 10; };
     function marca() { var i = Math.round(f.scrollLeft / passo()); [].forEach.call(p.children, function (e, j) { e.className = j === i ? 'on' : ''; }); }
-    function vai() { if (parado || document.hidden) return; var max = f.scrollWidth - f.clientWidth; if (max < 5) return; f.scrollLeft = f.scrollLeft + passo() > max + 5 ? 0 : f.scrollLeft + passo(); }
     f.addEventListener('scroll', marca, { passive: true });
-    ['touchstart', 'mousedown', 'wheel', 'focusin'].forEach(function (ev) { f.addEventListener(ev, function () { parado = true; clearTimeout(t); t = setTimeout(function () { parado = false; }, 8000); }, { passive: true }); });
+    /* 27/12: o carrossel não anda mais sozinho; setas para quem usa mouse ou teclado */
+    var r = f.parentNode;
+    if (r && !r.querySelector('.rb')) [['e', '‹', 'Painéis anteriores', -1], ['d', '›', 'Próximos painéis', 1]].forEach(function (b) {
+      var el = document.createElement('button'); el.type = 'button'; el.className = 'rb ' + b[0]; el.setAttribute('aria-label', b[2]); el.textContent = b[1];
+      el.onclick = function () { f.scrollLeft += b[3] * passo(); }; r.appendChild(el);
+    });
     marca(); clearInterval(P._roda);
-    if (!(window.matchMedia && matchMedia('(prefers-reduced-motion: reduce)').matches)) P._roda = setInterval(vai, 3500);
   };
   P.ligarCupons = function (raiz) {
     [].forEach.call((raiz || document).querySelectorAll('.js-cp'), function (b) {

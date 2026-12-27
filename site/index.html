@@ -44,22 +44,25 @@ fbq('track','PageView');
   .list li i{font-style:normal;flex:none;width:22px;text-align:center}
   .list li small{color:var(--mut);font-size:13px}
   .btn{display:flex;align-items:center;justify-content:center;gap:10px;width:100%;background:var(--wa);color:#03200d;font-weight:900;font-size:19px;letter-spacing:.3px;text-decoration:none;padding:19px 16px;border-radius:16px;
-    box-shadow:0 10px 30px rgba(37,211,102,.35);animation:pulse 1.8s ease-in-out infinite}
+    box-shadow:0 10px 30px rgba(37,211,102,.35);animation:pulse 1.8s ease-in-out 4}
   .btn svg{width:26px;height:26px;flex:none}
   .btn:active{transform:scale(.97)}
   @keyframes pulse{0%,100%{box-shadow:0 10px 30px rgba(37,211,102,.35),0 0 0 0 rgba(37,211,102,.55)}50%{box-shadow:0 10px 30px rgba(37,211,102,.35),0 0 0 12px rgba(37,211,102,0)}}
   .how{font-size:13px;color:var(--mut);margin-top:-6px}
   .how b{color:var(--txt)}
   .urg{font-size:13.5px;color:var(--or2);font-weight:700}
-  .foot{font-size:11.5px;color:#6e6e78}
+  .foot{font-size:12px;color:#a3a3ae}
+  .foot a{color:inherit;text-decoration:underline;display:inline-block;padding:8px 2px}
+  .btn:focus-visible,.foot a:focus-visible{outline:3px solid #fff;outline-offset:3px}
+  @media (prefers-reduced-motion:reduce){.btn{animation:none}.btn:active{transform:none}}
   @media (max-height:640px){main{gap:11px;padding-top:12px}.brand img{width:46px;height:46px}.list li{font-size:14px}.btn{padding:16px}}
 </style>
 </head>
 <body>
 <main>
-  <div class="brand"><img src="logo.jpg" alt="Preço Baixo Club"><b>PREÇO BAIXO CLUB</b></div>
+  <div class="brand"><img src="logo-116.jpg" width="58" height="58" alt="Preço Baixo Club"><b>PREÇO BAIXO CLUB</b></div>
 
-  <span class="tag">🎄 OFERTAS DE NATAL</span>
+  <span class="tag">🔥 Ofertas conferidas todo dia</span>
 
   <h1>Entre agora e receba as <span>melhores ofertas</span> antes de todo mundo</h1>
 
@@ -72,9 +75,9 @@ fbq('track','PageView');
   <a class="btn" id="cta" href="whatsapp/"><svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12 2a10 10 0 0 0-8.6 15.1L2 22l5-1.3A10 10 0 1 0 12 2zm0 18.2a8.2 8.2 0 0 1-4.2-1.2l-.3-.2-3 .8.8-2.9-.2-.3A8.2 8.2 0 1 1 12 20.2zm4.5-6.1c-.2-.1-1.5-.7-1.7-.8s-.4-.1-.6.1-.7.8-.8 1-.3.2-.5.1a6.7 6.7 0 0 1-3.3-2.9c-.3-.4.3-.4.7-1.3a.5.5 0 0 0 0-.4l-.8-1.8c-.2-.5-.4-.4-.6-.4h-.5a1 1 0 0 0-.7.3 3 3 0 0 0-.9 2.2 5.1 5.1 0 0 0 1.1 2.7 11.7 11.7 0 0 0 4.5 4c1.7.7 2.3.8 3.2.6a2.7 2.7 0 0 0 1.8-1.2 2.2 2.2 0 0 0 .1-1.2c0-.1-.2-.2-.4-.3z"/></svg>ENTRAR NO GRUPO GRÁTIS</a>
   <p class="how">O WhatsApp vai abrir: é só tocar em <b>“Entrar no grupo”</b>.</p>
 
-  <p class="urg">🎁 Até o Natal, as melhores ofertas pra presentear quem você ama chegam primeiro no grupo.</p>
+  <p class="urg">🛒 Todo dia, as melhores ofertas chegam primeiro no grupo.</p>
 
-  <p class="foot">Preço Baixo Club · ofertas de lojas oficiais · precobaixobr.com.br</p>
+  <p class="foot">Preço Baixo Club · ofertas de lojas oficiais · precobaixobr.com.br · <a href="/privacidade/">Privacidade</a></p>
 </main>
 <script>
   document.getElementById('cta').addEventListener('click',function(e){
