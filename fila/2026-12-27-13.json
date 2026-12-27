@@ -63,6 +63,54 @@
     "moda",
     "casa"
    ]
+  },
+  {
+   "tipo": "oferta",
+   "id": "arn-102",
+   "loja": "Arno",
+   "img": "https://lojaarno.vteximg.com.br/arquivos/ids/183465/7895500767378_1.jpg",
+   "legenda": "*ABRA 2027 COM SUCO VERDE TODA MANHÃ 🥬*\n\n_Liquidificador Arno Powermix 700 Branco LQ12 — Liquidificador Arno Powermix 700 Branco LQ12 127V_\n\n🔥 Por R$ 115,99 em até 2x sem juros\n\n🛒 Compre aqui: https://is.gd/38PM3A\n\n🏬 Loja oficial Arno\n\n👥 Chame quem gosta de economizar — lá a pessoa escolhe o que quer receber: https://precobaixobr.com.br/grupos",
+   "subgrupos": [
+    "casa"
+   ]
+  },
+  {
+   "tipo": "oferta",
+   "id": "lego-2027768",
+   "loja": "Lego",
+   "img": "https://legobrasil.vteximg.com.br/arquivos/ids/194953/42236-lego-technic-garagem-personalizada-ford-mustang -7-.jpg",
+   "legenda": "*MONTE O MUSTANG DO SEU JEITO 🏎️🧱*\n\n_LEGO® Technic™ - Ford Mustang GT personalizável_\n\n🔥 Por R$ 659,99 em até 6x sem juros\n\n🛒 Compre aqui: https://is.gd/y7C5WR\n\n🏬 Loja oficial Lego\n\n👥 Chame quem gosta de economizar — lá a pessoa escolhe o que quer receber: https://precobaixobr.com.br/grupos",
+   "subgrupos": []
+  },
+  {
+   "tipo": "oferta",
+   "id": "miz-5888",
+   "loja": "Mizuno",
+   "img": "https://mizunobr.vteximg.com.br/arquivos/ids/227035/102028002_1-004-01.jpg",
+   "legenda": "*CADA QUILÔMETRO COM A TECNOLOGIA WAVE 🏃‍♀️*\n\n_Tênis de Corrida Feminino Mizuno Wave Rider 26 — Azul_\n\n🔥 Por R$ 699,99 em até 12x sem juros\n\n🛒 Compre aqui: https://is.gd/4LcYHS\n\n🏬 Loja oficial Mizuno\n\n👥 Chame quem gosta de economizar — lá a pessoa escolhe o que quer receber: https://precobaixobr.com.br/grupos",
+   "subgrupos": [
+    "moda"
+   ]
+  },
+  {
+   "tipo": "oferta",
+   "id": "lg-S4-W30L43FA.EB2GAM1.ESSP.BR.C",
+   "loja": "LG",
+   "img": "https://www.lg.com/content/dam/channel/wcms/br/images/ar-condicionado-residencial/s4-w30l43fa_eb2gam1_essp_br_c/Basic_450V.jpg",
+   "legenda": "*LIGUE O AR PELA VOZ NESSE CALORÃO 🗣️❄️*\n\n_LG Ar Condicionado Split DUAL InverterVoice 30.000, Quente/Frio, 220V - S4-W30L43FA_\n\n🔥 Por R$ 8.412,22\n\n🛒 Compre aqui: https://is.gd/4EhQFW\n\n🏬 Loja oficial LG\n\n👥 Chame quem gosta de economizar — lá a pessoa escolhe o que quer receber: https://precobaixobr.com.br/grupos",
+   "subgrupos": [
+    "tech"
+   ]
+  },
+  {
+   "tipo": "oferta",
+   "id": "amz-B07Y8HH54G",
+   "loja": "Amazon",
+   "img": "https://m.media-amazon.com/images/I/71w03BtHMnL._AC_SL1500_.jpg",
+   "legenda": "*15 KG DE CARNE E CEREAL PRO PELUDO 🐕🦴*\n\n_Ração Champ Carne e Cereal Para Cães Adultos 15 kg_\n\n🔥 Por R$ 97,23\n\n🛒 Compre aqui: https://amzn.to/4AqYbjN\n\n🏬 Vendido pela Amazon\n\n👥 Chame quem gosta de economizar — lá a pessoa escolhe o que quer receber: https://precobaixobr.com.br/grupos",
+   "subgrupos": [
+    "casa"
+   ]
   }
  ]
 }
