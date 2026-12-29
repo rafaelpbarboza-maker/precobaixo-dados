@@ -59,26 +59,6 @@
   },
   {
    "tipo": "oferta",
-   "id": "amz-B08CMKCPM1",
-   "loja": "Amazon",
-   "img": "https://m.media-amazon.com/images/I/61a49ylcQ-L._AC_SL1000_.jpg",
-   "legenda": "*17 LITROS NO MENOR PREÇO EM 3 MESES 🎒*\n\n_Mochila Mizuno Energy, Preto, 17 Litros_\n\n🔥 Por R$ 99,90\n\n🛒 Compre aqui: https://amzn.to/4k6BV8R\n\n🏬 Vendido pela Amazon\n\n👥 Chame quem gosta de economizar — lá a pessoa escolhe o que quer receber: https://precobaixobr.com.br/grupos",
-   "subgrupos": [
-    "moda"
-   ]
-  },
-  {
-   "tipo": "oferta",
-   "id": "ml-MLB21030521",
-   "loja": "Mercado Livre",
-   "img": "https://http2.mlstatic.com/D_NQ_NP_974034-MLA118564893844_102026-O.jpg",
-   "legenda": "*DOIS CELULARES SALVOS NA MESMA VIAGEM 📱🔋*\n\n_Carregador Portatil (power Bank) I2go 10000mah 2 Saidas USB Preto - I2go Plus Preto_\n\n🔥 Por R$ 69,90 em até 3x sem juros\n\n🛒 Compre aqui: https://meli.la/1C2sNRn\n\n🏬 Loja oficial I2GO no Mercado Livre\n\n👥 Chame quem gosta de economizar — lá a pessoa escolhe o que quer receber: https://precobaixobr.com.br/grupos",
-   "subgrupos": [
-    "tech"
-   ]
-  },
-  {
-   "tipo": "oferta",
    "id": "miz-6685",
    "loja": "Mizuno",
    "img": "https://mizunobr.vteximg.com.br/arquivos/ids/233592/101041041_2-031-01.jpg",
@@ -97,10 +77,10 @@
   },
   {
    "tipo": "oferta",
-   "id": "ml-MLB37036172",
+   "id": "ml-MLB21030521",
    "loja": "Mercado Livre",
-   "img": "https://http2.mlstatic.com/D_NQ_NP_761532-MLA96083081267_102025-O.jpg",
-   "legenda": "*SOM EM 3 ÂNGULOS PRO CHURRASCO DA LAJE 🔊🍖*\n\n_Caixa De Som Bluetooth 3 Angle Sound 12w Resistente À Água_\n\n🔥 Por R$ 109,90\n\n🛒 Compre aqui: https://meli.la/2gN3oYn\n\n🏬 Loja oficial Vivo no Mercado Livre\n\n👥 Chame quem gosta de economizar — lá a pessoa escolhe o que quer receber: https://precobaixobr.com.br/grupos",
+   "img": "https://http2.mlstatic.com/D_NQ_NP_974034-MLA118564893844_102026-O.jpg",
+   "legenda": "*DOIS CELULARES SALVOS NA MESMA VIAGEM 📱🔋*\n\n_Carregador Portatil (power Bank) I2go 10000mah 2 Saidas USB Preto - I2go Plus Preto_\n\n🔥 Por R$ 69,90 em até 3x sem juros\n\n🛒 Compre aqui: https://meli.la/1C2sNRn\n\n🏬 Loja oficial I2GO no Mercado Livre\n\n👥 Chame quem gosta de economizar — lá a pessoa escolhe o que quer receber: https://precobaixobr.com.br/grupos",
    "subgrupos": [
     "tech"
    ]
@@ -112,6 +92,44 @@
    "img": "https://cf.shopee.com.br/file/br-11134207-820lg-mv7qrwedl8n5f6",
    "legenda": "*PELE DE PORCELANA E OLHAR DE GUEIXA 🌸✨*\n\n_Kit Dupla Renovadores Faciais Kokeshi Pele Porcelana Olhos Gueixa_\n\n🔥 Por R$ 34,90\n\n🛒 Compre aqui: https://s.shopee.com.br/907w2TEb2W\n\n🏬 Loja oficial KOKESHI na Shopee\n\n👥 Chame quem gosta de economizar — lá a pessoa escolhe o que quer receber: https://precobaixobr.com.br/grupos",
    "subgrupos": []
+  },
+  {
+   "tipo": "oferta",
+   "id": "amz-B08CMKCPM1",
+   "loja": "Amazon",
+   "img": "https://m.media-amazon.com/images/I/61a49ylcQ-L._AC_SL1000_.jpg",
+   "legenda": "*17 LITROS NO MENOR PREÇO EM 3 MESES 🎒*\n\n_Mochila Mizuno Energy, Preto, 17 Litros_\n\n🔥 Por R$ 99,90\n\n🛒 Compre aqui: https://amzn.to/4k6BV8R\n\n🏬 Vendido pela Amazon\n\n👥 Chame quem gosta de economizar — lá a pessoa escolhe o que quer receber: https://precobaixobr.com.br/grupos",
+   "subgrupos": [
+    "moda"
+   ]
+  },
+  {
+   "tipo": "oferta",
+   "id": "shp-408653169_22693688637",
+   "loja": "Shopee",
+   "img": "https://cf.shopee.com.br/file/br-11134207-820l7-mr092rpnk5j87a",
+   "legenda": "*PORTÁTIL PRA SE PESAR ATÉ NA VIAGEM 🧳⚖️*\n\n_Balança Digital De Vidro até 180Kg Portátil Corporal_\n\n🔥 Por R$ 33,99\n\n🛒 Compre aqui: https://s.shopee.com.br/80FOqnRhTQ\n\n🏬 Loja oficial SELLNEEDS na Shopee\n\n👥 Chame quem gosta de economizar — lá a pessoa escolhe o que quer receber: https://precobaixobr.com.br/grupos",
+   "subgrupos": []
+  },
+  {
+   "tipo": "oferta",
+   "id": "ml-MLB37036172",
+   "loja": "Mercado Livre",
+   "img": "https://http2.mlstatic.com/D_NQ_NP_761532-MLA96083081267_102025-O.jpg",
+   "legenda": "*SOM EM 3 ÂNGULOS PRO CHURRASCO DA LAJE 🔊🍖*\n\n_Caixa De Som Bluetooth 3 Angle Sound 12w Resistente À Água_\n\n🔥 Por R$ 109,90\n\n🛒 Compre aqui: https://meli.la/2gN3oYn\n\n🏬 Loja oficial Vivo no Mercado Livre\n\n👥 Chame quem gosta de economizar — lá a pessoa escolhe o que quer receber: https://precobaixobr.com.br/grupos",
+   "subgrupos": [
+    "tech"
+   ]
+  },
+  {
+   "tipo": "oferta",
+   "id": "shp-1242044379_22692993343",
+   "loja": "Shopee",
+   "img": "https://cf.shopee.com.br/file/br-11134207-820lz-mw05nk8aj3swe2",
+   "legenda": "*PROTEÍNA CONCENTRADA PRA RECUPERAR O MÚSCULO 💪🥛*\n\n_Whey Protein 100% Concentrado Refil 900g Dark Lab_\n\n🔥 Por R$ 139,90\n\n🛒 Compre aqui: https://s.shopee.com.br/2qXIhIlETf\n\n🏬 Loja oficial Dark Lab na Shopee\n\n👥 Chame quem gosta de economizar — lá a pessoa escolhe o que quer receber: https://precobaixobr.com.br/grupos",
+   "subgrupos": [
+    "fitness"
+   ]
   }
  ]
 }
