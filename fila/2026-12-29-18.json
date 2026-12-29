@@ -67,32 +67,20 @@
   },
   {
    "tipo": "oferta",
+   "id": "shp-338537405_47402043149",
+   "loja": "Shopee",
+   "img": "https://cf.shopee.com.br/file/br-11134207-81z1k-mhgap17esoaq29",
+   "legenda": "*MELATONINA NA ROTINA DA HORA DE DORMIR 🌙😴*\n\n_Magnésio Inositol Taurina Melatonina 210g Bodyaction_\n\n🔥 Por R$ 54,00\n\n🛒 Compre aqui: https://s.shopee.com.br/5frU0JRDWC\n\n🏬 Loja oficial Hard Extreme na Shopee\n\n👥 Chame quem gosta de economizar — lá a pessoa escolhe o que quer receber: https://precobaixobr.com.br/grupos",
+   "subgrupos": []
+  },
+  {
+   "tipo": "oferta",
    "id": "amz-B0H9M6BJ4X",
    "loja": "Amazon",
    "img": "https://m.media-amazon.com/images/I/51BeHAjAYkL._AC_SL1080_.jpg",
    "legenda": "*GALAXY WATCH9 CREME: BAIXOU AINDA MAIS 📉⌚*\n\n_Samsung Galaxy Watch9 Smartwatch 40mm BT, Galaxy AI - Creme_\n\n🔥 Por R$ 1.549,94\n📉 Saiu aqui por R$ 1.549,95 — agora R$ 1.549,94\n\n🛒 Compre aqui: https://amzn.to/3XxFBsH\n\n🏬 Vendido pela Amazon\n\n👥 Chame quem gosta de economizar — lá a pessoa escolhe o que quer receber: https://precobaixobr.com.br/grupos",
    "subgrupos": [
     "tech"
-   ]
-  },
-  {
-   "tipo": "oferta",
-   "id": "ml-MLB20570214",
-   "loja": "Mercado Livre",
-   "img": "https://http2.mlstatic.com/D_NQ_NP_767793-MLA99568255858_122025-O.jpg",
-   "legenda": "*SAIA DE CASA COM ESCOVA DE SALÃO 💁‍♀️*\n\n_Escova Secadora Stylish Keration Brush 3d Bivolt_\n\n🔥 Por R$ 134,89\n\n🛒 Compre aqui: https://meli.la/2Dwhuet\n\n🏬 Vendido pelo Mercado Livre\n\n👥 Chame quem gosta de economizar — lá a pessoa escolhe o que quer receber: https://precobaixobr.com.br/grupos",
-   "subgrupos": [
-    "beleza"
-   ]
-  },
-  {
-   "tipo": "oferta",
-   "id": "amz-B0D98VWP2V",
-   "loja": "Amazon",
-   "img": "https://m.media-amazon.com/images/I/51EASto3heL._AC_SL1000_.jpg",
-   "legenda": "*6,2 LITROS COMANDADOS COM UM TOQUE 🍟*\n\n_Philips Walita Fritadeira Airfryer Série 2000 6,2L, Painel Touch, 110V_\n\n🔥 Por R$ 370,98\n\n🛒 Compre aqui: https://amzn.to/3WBtwCA\n\n🏬 Vendido pela Amazon\n\n👥 Chame quem gosta de economizar — lá a pessoa escolhe o que quer receber: https://precobaixobr.com.br/grupos",
-   "subgrupos": [
-    "casa"
    ]
   },
   {
@@ -107,12 +95,50 @@
   },
   {
    "tipo": "oferta",
+   "id": "ml-MLB20570214",
+   "loja": "Mercado Livre",
+   "img": "https://http2.mlstatic.com/D_NQ_NP_767793-MLA99568255858_122025-O.jpg",
+   "legenda": "*SAIA DE CASA COM ESCOVA DE SALÃO 💁‍♀️*\n\n_Escova Secadora Stylish Keration Brush 3d Bivolt_\n\n🔥 Por R$ 134,89\n\n🛒 Compre aqui: https://meli.la/2Dwhuet\n\n🏬 Vendido pelo Mercado Livre\n\n👥 Chame quem gosta de economizar — lá a pessoa escolhe o que quer receber: https://precobaixobr.com.br/grupos",
+   "subgrupos": [
+    "beleza"
+   ]
+  },
+  {
+   "tipo": "oferta",
+   "id": "shp-443076516_23494418394",
+   "loja": "Shopee",
+   "img": "https://cf.shopee.com.br/file/br-11134207-820l6-mwpy36xo2br524",
+   "legenda": "*MAGNÉSIO E MELATONINA ANTES DE APAGAR A LUZ 🌙😴*\n\n_Kit 3x Magnésio e Inositol Taurina Melatonina 210g Bodyaction_\n\n🔥 Por R$ 165,00\n\n🛒 Compre aqui: https://s.shopee.com.br/5qAuCzUUVd\n\n🏬 Loja oficial Bodyaction na Shopee\n\n👥 Chame quem gosta de economizar — lá a pessoa escolhe o que quer receber: https://precobaixobr.com.br/grupos",
+   "subgrupos": []
+  },
+  {
+   "tipo": "oferta",
+   "id": "amz-B0D98VWP2V",
+   "loja": "Amazon",
+   "img": "https://m.media-amazon.com/images/I/51EASto3heL._AC_SL1000_.jpg",
+   "legenda": "*6,2 LITROS COMANDADOS COM UM TOQUE 🍟*\n\n_Philips Walita Fritadeira Airfryer Série 2000 6,2L, Painel Touch, 110V_\n\n🔥 Por R$ 370,98\n\n🛒 Compre aqui: https://amzn.to/3WBtwCA\n\n🏬 Vendido pela Amazon\n\n👥 Chame quem gosta de economizar — lá a pessoa escolhe o que quer receber: https://precobaixobr.com.br/grupos",
+   "subgrupos": [
+    "casa"
+   ]
+  },
+  {
+   "tipo": "oferta",
    "id": "ml-MLB25969290",
    "loja": "Mercado Livre",
    "img": "https://http2.mlstatic.com/D_NQ_NP_775867-MLA99944484715_112025-O.jpg",
    "legenda": "*PRA FÃ DA JULIETTE CAPRICHAR NO CABELO 💇‍♀️*\n\n_Escova Secadora By Juliette Mondial 1300W - ES-JU-03_\n\n🔥 Por R$ 159,00 em até 4x sem juros\n\n🛒 Compre aqui: https://meli.la/1QJzidb\n\n🏬 Vendido pelo Mercado Livre\n\n👥 Chame quem gosta de economizar — lá a pessoa escolhe o que quer receber: https://precobaixobr.com.br/grupos",
    "subgrupos": [
     "beleza"
+   ]
+  },
+  {
+   "tipo": "oferta",
+   "id": "shp-1242044379_23293253949",
+   "loja": "Shopee",
+   "img": "https://cf.shopee.com.br/file/br-11134207-820lc-mwkiqby5mbcy37",
+   "legenda": "*GARANTA A PROTEÍNA DO SHAKE PÓS-ACADEMIA 💪🥤*\n\n_Whey Protein Concentrado 1Kg Dark Lab_\n\n🔥 Por R$ 136,90\n\n🛒 Compre aqui: https://s.shopee.com.br/6L7AnuWzHE\n\n🏬 Loja oficial Dark Lab na Shopee\n\n👥 Chame quem gosta de economizar — lá a pessoa escolhe o que quer receber: https://precobaixobr.com.br/grupos",
+   "subgrupos": [
+    "fitness"
    ]
   },
   {
@@ -137,11 +163,13 @@
   },
   {
    "tipo": "oferta",
-   "id": "shp-338537405_47402043149",
+   "id": "shp-325008325_25745811858",
    "loja": "Shopee",
-   "img": "https://cf.shopee.com.br/file/br-11134207-81z1k-mhgap17esoaq29",
-   "legenda": "*MELATONINA NA ROTINA DA HORA DE DORMIR 🌙😴*\n\n_Magnésio Inositol Taurina Melatonina 210g Bodyaction_\n\n🔥 Por R$ 54,00\n\n🛒 Compre aqui: https://s.shopee.com.br/5frU0JRDWC\n\n🏬 Loja oficial Hard Extreme na Shopee\n\n👥 Chame quem gosta de economizar — lá a pessoa escolhe o que quer receber: https://precobaixobr.com.br/grupos",
-   "subgrupos": []
+   "img": "https://cf.shopee.com.br/file/br-11134207-81z1k-mf2p13dpzuvbd9",
+   "legenda": "*ARROZ, FEIJÃO E MOLHO SEM GRUDAR NO FUNDO 🍚🍳*\n\n_Jogo de Panelas Legacy Antiaderente Revestimento Cerâmico 5 Peças Tampa de Vidro_\n\n🔥 Por R$ 309,90\n\n🛒 Compre aqui: https://s.shopee.com.br/7pvyafVCA7\n\n🏬 Loja oficial Na Web Group De Marcas na Shopee\n\n👥 Chame quem gosta de economizar — lá a pessoa escolhe o que quer receber: https://precobaixobr.com.br/grupos",
+   "subgrupos": [
+    "casa"
+   ]
   }
  ]
 }
