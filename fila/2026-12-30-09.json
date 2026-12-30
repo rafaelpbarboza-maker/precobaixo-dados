@@ -43,6 +43,14 @@
   },
   {
    "tipo": "oferta",
+   "id": "lego-2027768",
+   "loja": "Lego",
+   "img": "https://legobrasil.vteximg.com.br/arquivos/ids/194953/42236-lego-technic-garagem-personalizada-ford-mustang -7-.jpg",
+   "legenda": "*PERSONALIZE SEU PRÓPRIO MUSTANG GT PEÇA A PEÇA 🏎️*\n\n_LEGO® Technic™ - Ford Mustang GT personalizável_\n\n🔥 Por R$ 659,99 em até 6x sem juros\n\n🛒 Compre aqui: https://is.gd/y7C5WR\n\n🏬 Loja oficial Lego\n\n👥 Chame quem gosta de economizar — lá a pessoa escolhe o que quer receber: https://precobaixobr.com.br/grupos",
+   "subgrupos": []
+  },
+  {
+   "tipo": "oferta",
    "id": "mgl-224578600",
    "loja": "Magalu",
    "img": "https://a-static.mlcdn.com.br/800x800/impressora-multifuncional-epson-ecotank-m3170-jato-de-tinta-monocromatica-wi-fi-usb/magazineluiza/224578600/f4c7dba40d56637138afb5c8d87ba00f.jpg",
@@ -73,22 +81,22 @@
   },
   {
    "tipo": "oferta",
-   "id": "nike-013554",
-   "loja": "Nike",
-   "img": "https://imgnike-a.akamaihd.net/768x768/013554ID.jpg",
-   "legenda": "*PÉ DA CRIANÇADA PRONTO PRA PISCINA 🩴*\n\n_Chinelo Nike Kawa Infantil_\n\n🔥 Por R$ 137,48\n\n🛒 Compre aqui: https://is.gd/6haySw\n\n🏬 Loja oficial Nike\n\n👥 Chame quem gosta de economizar — lá a pessoa escolhe o que quer receber: https://precobaixobr.com.br/grupos",
-   "subgrupos": [
-    "moda"
-   ]
-  },
-  {
-   "tipo": "oferta",
    "id": "amz-B076BB37Y3",
    "loja": "Amazon",
    "img": "https://m.media-amazon.com/images/I/81ci7cqj0CL._AC_SL1500_.jpg",
    "legenda": "*650W COM IMPACTO PRA FURAR A PAREDE 🔨*\n\n_MONDIAL Furadeira de Impacto com Maleta, Vermelho, 650W, 110V - NFFI-07M_\n\n🔥 Por R$ 119,00\n\n🛒 Compre aqui: https://amzn.to/4ul2ICW\n\n🏬 Vendido pela Amazon\n\n👥 Chame quem gosta de economizar — lá a pessoa escolhe o que quer receber: https://precobaixobr.com.br/grupos",
    "subgrupos": [
     "casa"
+   ]
+  },
+  {
+   "tipo": "oferta",
+   "id": "nike-013554",
+   "loja": "Nike",
+   "img": "https://imgnike-a.akamaihd.net/768x768/013554ID.jpg",
+   "legenda": "*PÉ DA CRIANÇADA PRONTO PRA PISCINA 🩴*\n\n_Chinelo Nike Kawa Infantil_\n\n🔥 Por R$ 137,48\n\n🛒 Compre aqui: https://is.gd/6haySw\n\n🏬 Loja oficial Nike\n\n👥 Chame quem gosta de economizar — lá a pessoa escolhe o que quer receber: https://precobaixobr.com.br/grupos",
+   "subgrupos": [
+    "moda"
    ]
   },
   {
@@ -140,6 +148,14 @@
    "subgrupos": [
     "beleza"
    ]
+  },
+  {
+   "tipo": "oferta",
+   "id": "mgl-241686400",
+   "loja": "Magalu",
+   "img": "https://a-static.mlcdn.com.br/800x800/guarda-roupa-solteiro-2-gavetas-2-portas-de-correr-moveis-henn-lucca/magazineluiza/241686400/1e4db34c38ad6d2e0ccffaae9e287df3.jpg",
+   "legenda": "*PORTAS DE CORRER PRO QUARTO PEQUENO 🚪*\n\n_Guarda-roupa Solteiro 2 Gavetas 2 Portas de Correr Móveis Henn Lucca_\n\n🔥 Por R$ 949,91\n\n🛒 Compre aqui: https://is.gd/dSrTPA\n\n🏬 Vendido e entregue pela Magalu\n\n👥 Chame quem gosta de economizar — lá a pessoa escolhe o que quer receber: https://precobaixobr.com.br/grupos",
+   "subgrupos": []
   }
  ]
 }
