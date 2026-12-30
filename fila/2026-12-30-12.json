@@ -65,6 +65,34 @@
   },
   {
    "tipo": "oferta",
+   "id": "pol-2014731",
+   "loja": "Polishop",
+   "img": "https://polishop.vteximg.com.br/arquivos/ids/796620/Bike-SB2000-1000x1000-1.jpg",
+   "legenda": "*PEDALE EM CASA E COMECE 2027 EM FORMA 🚴*\n\n_Bicicleta Ergométrica Spinning SB 2000 Genis Polishop_\n\n🔥 Por R$ 2.879,91 no Pix ou R$ 3.199,90 em até 10x sem juros\n\n🛒 Compre aqui: https://is.gd/EuLbTL\n\n🏬 Loja oficial Polishop\n\n👥 Chame quem gosta de economizar — lá a pessoa escolhe o que quer receber: https://precobaixobr.com.br/grupos",
+   "subgrupos": [
+    "casa"
+   ]
+  },
+  {
+   "tipo": "oferta",
+   "id": "amz-B0FDJZB3LQ",
+   "loja": "Amazon",
+   "img": "https://m.media-amazon.com/images/I/61WygRYa8gL._AC_SL1500_.jpg",
+   "legenda": "*MENOR PREÇO EM 3 MESES NO MOUSE 🖱️*\n\n_Mouse Gamer Redragon Azzmach Lite, Preto, 10000 DPI, 61g_\n\n🔥 Por R$ 79,90\n\n🛒 Compre aqui: https://amzn.to/49vVnak\n\n🏬 Vendido pela Amazon\n\n👥 Chame quem gosta de economizar — lá a pessoa escolhe o que quer receber: https://precobaixobr.com.br/grupos",
+   "subgrupos": [
+    "tech"
+   ]
+  },
+  {
+   "tipo": "oferta",
+   "id": "lego-2027405",
+   "loja": "Lego",
+   "img": "https://legobrasil.vteximg.com.br/arquivos/ids/192032/71514-lego-DREAMZzz-Jatossauro -6-.jpg",
+   "legenda": "*PRESENTEIE O PEQUENO SONHADOR COM O JATOSSAURO 🦖*\n\n_LEGO® DREAMZzz - Jatossauro_\n\n🔥 Por R$ 699,99 em até 6x sem juros\n\n🛒 Compre aqui: https://is.gd/9q2dde\n\n🏬 Loja oficial Lego\n\n👥 Chame quem gosta de economizar — lá a pessoa escolhe o que quer receber: https://precobaixobr.com.br/grupos",
+   "subgrupos": []
+  },
+  {
+   "tipo": "oferta",
    "id": "ml-MLB3787421203",
    "loja": "Mercado Livre",
    "img": "https://http2.mlstatic.com/D_NQ_NP_798038-MLB86415235953_062025-O-mochila-notebook-escolar-impermeavel-reforcada-cabo-usb-fone.jpg",
@@ -75,10 +103,20 @@
   },
   {
    "tipo": "oferta",
-   "id": "amz-B0FDJZB3LQ",
+   "id": "lg-LP1419IVSI.EC1AAMZ.ESSP.BR.C",
+   "loja": "LG",
+   "img": "https://www.lg.com/content/dam/channel/wcms/br/images/ar-condicionado-residencial/lp1419ivsi/450.jpg",
+   "legenda": "*14.000 BTUS QUE MUDAM DE CÔMODO ❄️*\n\n_LG Ar-Condicionado Dual Inverter AI Portátil 14.000 BTU Frio 127V - LP1419IVSI_\n\n🔥 Por R$ 5.606,11\n\n🛒 Compre aqui: https://is.gd/e6KldN\n\n🏬 Loja oficial LG\n\n👥 Chame quem gosta de economizar — lá a pessoa escolhe o que quer receber: https://precobaixobr.com.br/grupos",
+   "subgrupos": [
+    "tech"
+   ]
+  },
+  {
+   "tipo": "oferta",
+   "id": "amz-B0FPBPPYBR",
    "loja": "Amazon",
-   "img": "https://m.media-amazon.com/images/I/61WygRYa8gL._AC_SL1500_.jpg",
-   "legenda": "*MENOR PREÇO EM 3 MESES NO MOUSE 🖱️*\n\n_Mouse Gamer Redragon Azzmach Lite, Preto, 10000 DPI, 61g_\n\n🔥 Por R$ 79,90\n\n🛒 Compre aqui: https://amzn.to/49vVnak\n\n🏬 Vendido pela Amazon\n\n👥 Chame quem gosta de economizar — lá a pessoa escolhe o que quer receber: https://precobaixobr.com.br/grupos",
+   "img": "https://m.media-amazon.com/images/I/71pvbOyE-FL._AC_SL1500_.jpg",
+   "legenda": "*SÉRIE NO QUARTO COM HDR10 E WI-FI 📺*\n\n_PHILIPS, Smart TV, 32\" HD, 32PHG6910/78, HDR10, HDMI, USB, Dolby Audio, Wi-Fi_\n\n🔥 Por R$ 999,00\n\n🛒 Compre aqui: https://amzn.to/49aa7LN\n\n🏬 Vendido pela Amazon\n\n👥 Chame quem gosta de economizar — lá a pessoa escolhe o que quer receber: https://precobaixobr.com.br/grupos",
    "subgrupos": [
     "tech"
    ]
