@@ -43,12 +43,52 @@
   },
   {
    "tipo": "oferta",
+   "id": "miz-10740",
+   "loja": "Mizuno",
+   "img": "https://mizunobr.vteximg.com.br/arquivos/ids/354893/102329002AZCLBC.jpg",
+   "legenda": "*PRESENTEIE QUEM CORRE TODA MANHÃ 🏃‍♂️*\n\n_Tênis de Corrida Mizuno Wave Sky 9 — Azul_\n\n🔥 Por R$ 529,99 em até 12x sem juros\n\n🛒 Compre aqui: https://is.gd/NFEBSI\n\n🏬 Loja oficial Mizuno\n\n👥 Chame quem gosta de economizar — lá a pessoa escolhe o que quer receber: https://precobaixobr.com.br/grupos",
+   "subgrupos": [
+    "moda"
+   ]
+  },
+  {
+   "tipo": "oferta",
+   "id": "ml-MLB10513381",
+   "loja": "Mercado Livre",
+   "img": "https://http2.mlstatic.com/D_NQ_NP_953439-MLA99450372734_112025-O.jpg",
+   "legenda": "*6 PÁS TURBO CONTRA O CALOR DE JANEIRO 🌀*\n\n_Ventilador de Coluna Ventisol Turbo 6 Pás 40cm Preto 3851_\n\n🔥 Por R$ 179,34\n\n🛒 Compre aqui: https://meli.la/2EVTm1w\n\n🏬 Vendido pelo Mercado Livre\n\n👥 Chame quem gosta de economizar — lá a pessoa escolhe o que quer receber: https://precobaixobr.com.br/grupos",
+   "subgrupos": [
+    "casa"
+   ]
+  },
+  {
+   "tipo": "oferta",
+   "id": "shp-862830026_23793927191",
+   "loja": "Shopee",
+   "img": "https://cf.shopee.com.br/file/sg-11134201-825b0-mw76zpv48wsk03",
+   "legenda": "*FEIJÃO DA SEMANA SEM GRUDAR NO FUNDO 🫘*\n\n_Panela De Pressão 4,5 Litros Antiaderente Teflon Com Tampa Externa Cinza_\n\n🔥 Por R$ 149,90\n\n🛒 Compre aqui: https://s.shopee.com.br/8VBi1hvyzF\n\n🏬 Loja oficial impório_ecommerce na Shopee\n\n👥 Chame quem gosta de economizar — lá a pessoa escolhe o que quer receber: https://precobaixobr.com.br/grupos",
+   "subgrupos": [
+    "casa"
+   ]
+  },
+  {
+   "tipo": "oferta",
    "id": "amz-B09B2TSNNN",
    "loja": "Amazon",
    "img": "https://m.media-amazon.com/images/I/81R7B3TwIBL._AC_SL1500_.jpg",
    "legenda": "*ALEXA COM TELA E GRAVE 2X MAIS FORTE 🔊*\n\n_Echo Show 5 (Geração mais recente) | Smart display com Alexa, graves 2x mais potentes e som mais nítido | Cor Preta, com Acesso Antecipado à Alexa+_\n\n🔥 Por R$ 628,97\n\n🛒 Compre aqui: https://amzn.to/3VD8gfl\n\n🏬 Vendido pela Amazon\n\n👥 Chame quem gosta de economizar — lá a pessoa escolhe o que quer receber: https://precobaixobr.com.br/grupos",
    "subgrupos": [
     "tech"
+   ]
+  },
+  {
+   "tipo": "oferta",
+   "id": "mgl-240306400",
+   "loja": "Magalu",
+   "img": "https://a-static.mlcdn.com.br/800x800/batedeira-planetaria-philco-preta-800w-12-velocidades-5-litros-pbp90a-103401154/magazineluiza/240306400/da8202845ac56c15809d315740de3900.jpg",
+   "legenda": "*5 LITROS PRA DOBRAR A RECEITA DO BOLO 🍰*\n\n_Batedeira Planetária Philco Preta 800W 12 Velocidades 5 Litros PBP90A 103401154_\n\n🔥 Por R$ 329,90 no Pix ou R$ 347,28 em até 8x sem juros\n\n🛒 Compre aqui: https://is.gd/WYNUzi\n\n🏬 Vendido e entregue pela Magalu\n\n👥 Chame quem gosta de economizar — lá a pessoa escolhe o que quer receber: https://precobaixobr.com.br/grupos",
+   "subgrupos": [
+    "casa"
    ]
   },
   {
@@ -63,13 +103,11 @@
   },
   {
    "tipo": "oferta",
-   "id": "shp-862830026_23793927191",
+   "id": "shp-616222685_23399292930",
    "loja": "Shopee",
-   "img": "https://cf.shopee.com.br/file/sg-11134201-825b0-mw76zpv48wsk03",
-   "legenda": "*FEIJÃO DA SEMANA SEM GRUDAR NO FUNDO 🫘*\n\n_Panela De Pressão 4,5 Litros Antiaderente Teflon Com Tampa Externa Cinza_\n\n🔥 Por R$ 149,90\n\n🛒 Compre aqui: https://s.shopee.com.br/8VBi1hvyzF\n\n🏬 Loja oficial impório_ecommerce na Shopee\n\n👥 Chame quem gosta de economizar — lá a pessoa escolhe o que quer receber: https://precobaixobr.com.br/grupos",
-   "subgrupos": [
-    "casa"
-   ]
+   "img": "https://cf.shopee.com.br/file/br-11134207-820l8-mpwvn7z1t5vl10",
+   "legenda": "*TRÊS ÓLEOS, UM PRA CADA NECESSIDADE 🥥✨*\n\n_Kit com 3 Óleos de Tratamento Coco, Super Óleos e Multibenefícios_\n\n🔥 Por R$ 46,20\n\n🛒 Compre aqui: https://s.shopee.com.br/1D9uTIeFB\n\n🏬 Loja oficial Salon Line na Shopee\n\n👥 Chame quem gosta de economizar — lá a pessoa escolhe o que quer receber: https://precobaixobr.com.br/grupos",
+   "subgrupos": []
   }
  ]
 }
